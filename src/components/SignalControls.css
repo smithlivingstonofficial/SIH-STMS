@@ -1,0 +1,51 @@
+.signal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.signal-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  background-color: #fff;
+}
+.signal-id {
+  font-family: monospace;
+  font-size: 0.9em;
+  color: #555;
+  word-break: break-all;
+  margin-top: 0;
+}
+.status-red, .status-yellow, .status-green {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+.status-red { color: #dc3545; }
+.status-yellow { color: #ffc107; }
+.status-green { color: #28a745; }
+.button-group {
+  margin: 10px 0;
+  display: flex;
+  gap: 10px;
+}
+.button-group button, .btn-delete {
+  flex-grow: 1;
+  padding: 8px 12px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-weight: bold;
+}
+.button-group button:hover, .btn-delete:hover {
+  opacity: 0.8;
+}
+.btn-green { background-color: #28a745; }
+.btn-yellow { background-color: #ffc107; }
+.btn-red { background-color: #dc3545; }
+.btn-delete {
+  background-color: #6c757d;
+  width: 100%;
+}
